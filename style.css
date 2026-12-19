@@ -1,0 +1,82 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+
+}
+body{
+    font-family: sans-serif;
+    background-color: #0f172a;
+    padding: 30px;
+    color:whitesmoke;
+}
+.container{
+    max-width: 800px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.seccard {
+    display: flex;
+    display: grid;
+    grid-template-columns:repeat(3,1fr);
+    gap: 20px;
+}
+.card1{
+background-color: #1e293b;
+padding: 20px;
+border-radius: 10px;
+border: 10px;
+}
+.Hell{
+    font-size: 10px;
+    color: grey;
+
+}
+.amount{
+    margin-top: 5px;
+    font-weight: bold;
+}
+.sec1{
+background-color: #1e293b;
+padding: 20px;
+border-radius: 10px;
+border: 10px;
+}
+.transaction{
+    display: flex;
+    flex-wrap: wrap;
+    gap:5px;
+}
+input,select{
+    padding: 10px;
+    background-color: #273a66;
+    border-radius: 5px;
+    color: beige;
+    border: 5px;
+}
+button{
+    background: rgb(46, 131, 211);
+    border: none;
+    padding: 2px;
+    cursor:pointer;
+    border-radius: 2px;
+}
+button:hover{
+    background: rgb(11, 181, 70);
+    
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+}
+
+th, td {
+  text-align: left;
+  padding: 12px 8px;
+  border-bottom: 1px solid #334155;
+}
+
+th { color: #94a3b8; font-size: 0.85rem; }

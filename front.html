@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>personal finance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <header>
+        <h1> PERSONAL FINANCE TRACKER </h1>
+        <p>
+            this help to track your money.
+        </p>
+    </header>
+    <section class ="seccard">
+       <div class ="cards1">
+        <h1 class ="Hell"> balance</h1>
+        <p class ="amount"> here see your balance </p>
+       </div>
+       <div class ="cards1">
+        <h1 class ="Hell"> expences </h1>
+        <p class ="amount"> track your expenses </p>
+       </div>
+       <div class ="cards1">
+        <h1 class ="Hell"> total income  </h1>
+        <p class ="amount">here you see your income </p>
+       </div>
+    </section>
+    <section class ="sect1">
+        <h2> transaction </h2>
+        <form id="transaction-form">
+            <select id="type">
+            <option value="income">
+              income
+            </option>
+            <option value="expenses">
+                expenses
+            </option>
+            </select>
+            <input type="text" id="category" placeholder="category">
+            <input type="number" id="amount" placeholder="amount">
+            <input type="date" id="date" required>
+            <button type="submit"> add transication</button>
+        </form>
+    </section>
+     <section class="history-card">
+  <h2>Transaction History</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>Category</th>
+        <th>Type</th>
+        <th>Amount</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>2026-12-19</td>
+        <td>Freelance</td>
+        <td>Income</td>
+        <td class="pos">+₹5,000</td>
+      </tr>
+      <tr>
+        <td>2026-12-19</td>
+        <td>Food</td>
+        <td>Expense</td>
+        <td class="neg">-₹350</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+</div>
+</body>
+</html>
